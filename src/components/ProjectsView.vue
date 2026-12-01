@@ -124,7 +124,14 @@ watch(
     </Swiper>
     <div class="flex justify-between items-center w-full">
       <div class="flex justify-start items-center gap-2">
-        <button
+        <div
+          class="flex justify-center items-center py-[2px] px-[14.5px] rounded-lg border cursor-pointer desktop-text text-gray-subtitle border-orange-second"
+        >
+          <p class="text-title-text">{{ activeIndex + 1 }}</p>
+          <span>/</span>
+          <p>{{ projectPortfolio.length }}</p>
+        </div>
+        <!-- <button
           v-for="(_, index) in projectPortfolio"
           :key="index"
           class="flex justify-center items-center gap-2.5 py-1 px-4 rounded-lg border cursor-pointer desktop-text text-title-text"
@@ -132,7 +139,7 @@ watch(
           @click="swiperInstance?.slideTo(index)"
         >
           {{ index + 1 }}
-        </button>
+        </button> -->
       </div>
       <div class="flex justify-end items-center gap-3">
         <button
