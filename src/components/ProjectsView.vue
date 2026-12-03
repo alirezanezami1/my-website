@@ -131,15 +131,6 @@ watch(
           <span>/</span>
           <p>{{ projectPortfolio.length }}</p>
         </div>
-        <!-- <button
-          v-for="(_, index) in projectPortfolio"
-          :key="index"
-          class="flex justify-center items-center gap-2.5 py-1 px-4 rounded-lg border cursor-pointer desktop-text text-title-text"
-          :class="activeIndex === index ? 'border-orange-second' : 'border-main-border'"
-          @click="swiperInstance?.slideTo(index)"
-        >
-          {{ index + 1 }}
-        </button> -->
       </div>
       <div class="flex justify-end items-center gap-3">
         <button
