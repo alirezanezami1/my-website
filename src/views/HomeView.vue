@@ -8,7 +8,7 @@ import IntroduceView from '@/components/IntroduceView.vue'
 import AboutMeView from '@/components/AboutMeView.vue'
 import ProjectsView from '@/components/ProjectsView.vue'
 import ContactUsView from '@/components/ContactUsView.vue'
-import skillsView from '@/components/skillsView.vue'
+import SkillsView from '@/components/SkillsView.vue'
 import { useToast } from 'vue-toastification'
 
 import { getProfileData } from '@/services/api.js'
@@ -140,7 +140,7 @@ onMounted(async () => {
 
             <FrameIconPlus />
 
-            <skillsView />
+            <SkillsView />
 
             <FrameIconPlus />
 

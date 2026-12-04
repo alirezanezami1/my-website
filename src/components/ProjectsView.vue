@@ -122,61 +122,63 @@ watch(
         </div>
       </SwiperSlide>
     </Swiper>
-    <div class="flex justify-between items-center w-full">
-      <div class="flex justify-start items-center gap-2">
-        <div
-          class="flex justify-center items-center py-[2px] px-[14.5px] rounded-lg border cursor-pointer desktop-text text-gray-subtitle border-orange-second"
-        >
-          <p class="text-title-text">{{ activeIndex + 1 }}</p>
-          <span>/</span>
-          <p>{{ projectPortfolio.length }}</p>
+    <div v-if="projectPortfolio.length > 1" class="flex justify-center items-center w-full">
+      <div class="flex justify-between items-center w-full">
+        <div class="flex justify-start items-center gap-2">
+          <div
+            class="flex justify-center items-center py-[2px] px-[14.5px] rounded-lg border cursor-pointer desktop-text text-gray-subtitle border-orange-second"
+          >
+            <p class="text-title-text">{{ activeIndex + 1 }}</p>
+            <span>/</span>
+            <p>{{ projectPortfolio.length }}</p>
+          </div>
         </div>
-      </div>
-      <div class="flex justify-end items-center gap-3">
-        <button
-          :disabled="isBeginning"
-          @click="swiperInstance?.slidePrev()"
-          class="flex justify-center items-center py-2.5 px-[22px] rounded-full border border-main-border cursor-pointer"
-          :class="isBeginning ? 'opacity-50 cursor-default' : 'opacity-100'"
-        >
-          <svg
-            xmlns="http://www.w3.org/2000/svg"
-            width="20"
-            height="20"
-            viewBox="0 0 20 20"
-            fill="none"
+        <div class="flex justify-end items-center gap-3">
+          <button
+            :disabled="isBeginning"
+            @click="swiperInstance?.slidePrev()"
+            class="flex justify-center items-center py-2.5 px-[22px] rounded-full border border-main-border cursor-pointer"
+            :class="isBeginning ? 'opacity-50 cursor-default' : 'opacity-100'"
           >
-            <path
-              d="M7.5 5L12.5 10L7.5 15"
-              stroke-width="1.25"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              stroke="#212121"
-            />
-          </svg>
-        </button>
-        <button
-          :disabled="isEnd"
-          @click="swiperInstance?.slideNext()"
-          class="flex justify-center items-center py-2.5 px-[22px] rounded-full border border-main-border rotate-180 cursor-pointer"
-          :class="isEnd ? 'opacity-50 cursor-default' : 'opacity-100'"
-        >
-          <svg
-            xmlns="http://www.w3.org/2000/svg"
-            width="20"
-            height="20"
-            viewBox="0 0 20 20"
-            fill="none"
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="20"
+              height="20"
+              viewBox="0 0 20 20"
+              fill="none"
+            >
+              <path
+                d="M7.5 5L12.5 10L7.5 15"
+                stroke-width="1.25"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke="#212121"
+              />
+            </svg>
+          </button>
+          <button
+            :disabled="isEnd"
+            @click="swiperInstance?.slideNext()"
+            class="flex justify-center items-center py-2.5 px-[22px] rounded-full border border-main-border rotate-180 cursor-pointer"
+            :class="isEnd ? 'opacity-50 cursor-default' : 'opacity-100'"
           >
-            <path
-              d="M7.5 5L12.5 10L7.5 15"
-              stroke-width="1.25"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              stroke="#212121"
-            />
-          </svg>
-        </button>
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="20"
+              height="20"
+              viewBox="0 0 20 20"
+              fill="none"
+            >
+              <path
+                d="M7.5 5L12.5 10L7.5 15"
+                stroke-width="1.25"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke="#212121"
+              />
+            </svg>
+          </button>
+        </div>
       </div>
     </div>
   </div>
