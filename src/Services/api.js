@@ -19,7 +19,7 @@ export const getProfileData = async () => {
 
 export const getProjectsData = async () => {
   try {
-    const response = await api.get('/projects')
+    const response = await api.get('/projects?orderby=display_order&order=asc')
     return response.data
   } catch (error) {
     toast.error('در دریافت اطلاعات مشکلی پیش آمد. لطفاً بعداً دوباره تلاش کنید.')
