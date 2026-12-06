@@ -10,6 +10,7 @@ import ProjectsView from '@/components/ProjectsView.vue'
 import ContactUsView from '@/components/ContactUsView.vue'
 import SkillsView from '@/components/SkillsView.vue'
 import ExperienceView from '@/components/ExperienceView.vue'
+import CommentsView from '@/components/CommentsView.vue'
 import { useToast } from 'vue-toastification'
 
 import { getProfileData } from '@/services/api.js'
@@ -146,6 +147,10 @@ onMounted(async () => {
             <FrameIconPlus />
 
             <ExperienceView />
+
+            <FrameIconPlus />
+
+            <CommentsView />
 
             <FrameIconPlus />
 
