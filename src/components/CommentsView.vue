@@ -2,7 +2,7 @@
   <div class="flex flex-col justify-center items-start gap-6 w-full">
     <div class="flex justify-start w-full items-center">
       <TitleButton class="gap-2.5 py-1 px-3 lg:px-4">
-        <p class="title-button-mobile lg:title-button-desktop text-title-text">نظرات</p>
+        <p class="title-button-mobile lg:title-button-desktop text-title-text"> نظرات</p>
       </TitleButton>
     </div>
     <div
