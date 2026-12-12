@@ -15,6 +15,7 @@ import { useToast } from 'vue-toastification'
 
 import { getProfileData } from '@/services/api.js'
 import { getProjectsData } from '@/services/api.js'
+import { getTestimonialsData } from '@/services/api.js'
 
 //// icons
 import GithubSvg from '@/components/Icons/GithubSvg.vue'
@@ -24,6 +25,7 @@ import TelegramSvg from '@/components/Icons/TelegramSvg.vue'
 
 const project = ref([])
 const projectPortfolio = ref([])
+const comments = ref([])
 const projectExperience = ref([])
 const profile = ref(null)
 const loading = ref(true)
@@ -67,11 +69,13 @@ provide('loading', loading)
 
 provide('projectPortfolio', projectPortfolio)
 provide('projectExperience', projectExperience)
+provide('comments', comments)
 
 onMounted(async () => {
   try {
     profile.value = await getProfileData()
     project.value = await getProjectsData()
+    comments.value = await getTestimonialsData()
 
     projectPortfolio.value = project.value.filter((item) => item.acf.show_in_portfolio)
     projectExperience.value = project.value.filter((item) => item.acf.show_in_experience)

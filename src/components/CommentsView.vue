@@ -1,3 +1,10 @@
+<script setup>
+import { inject } from 'vue'
+
+const comments = inject('comments')
+
+console.log(comments.value)
+</script>
 <template>
   <div class="flex flex-col justify-center items-start gap-6 w-full">
     <div class="flex justify-start w-full items-center">

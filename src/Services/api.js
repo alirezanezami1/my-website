@@ -26,3 +26,13 @@ export const getProjectsData = async () => {
     throw error
   }
 }
+
+export const getTestimonialsData = async () => {
+  try {
+    const response = await api.get('/testimonials')
+    return response.data
+  } catch (error) {
+    toast.error('در دریافت نظرات مشکلی پیش آمد. لطفاً بعداً دوباره تلاش کنید.')
+    throw error
+  }
+}
