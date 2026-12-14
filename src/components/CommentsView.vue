@@ -13,7 +13,7 @@ console.log(comments.value)
       </TitleButton>
     </div>
     <div
-      class="flex justify-center items-center gap-2.5 border border-main-border p-8 lg:p-0 lg:w-[612px] lg:h-[472px] rounded-xl"
+      class="flex justify-center items-center gap-2 border border-main-border p-8 lg:p-0 lg:w-[612px] lg:h-[472px] rounded-xl"
     ></div>
   </div>
 </template>
